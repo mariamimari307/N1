@@ -1,0 +1,30 @@
+@media (min-width: 1440px) {
+
+.search-form-1 {
+max-width: 1110px;
+margin: 0 auto;
+}
+
+.search-form-1 div {
+width: 33%;
+}
+
+.ft-check span {
+display: inline-block;
+}
+
+.search-btn {
+padding: 16px 35.5px;
+}
+
+.card-list {
+max-width: 1110px;
+margin: 120px auto 0;
+gap: 65px 30px;
+}
+
+.card {
+flex: 0 0 calc(33.33% - 30px);
+margin-top: 0;
+}
+}
